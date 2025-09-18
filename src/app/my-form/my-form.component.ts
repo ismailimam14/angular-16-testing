@@ -35,8 +35,6 @@ export class MyFormComponent {
       this.listName.push(name);
     }
 
-    console.log('form', this.form)
-
     this.form.markAllAsTouched();
   }
 
