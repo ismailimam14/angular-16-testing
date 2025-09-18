@@ -1,0 +1,19 @@
+<form [formGroup]="form">
+  <div>
+    <label>Name</label>
+    <input placeholder="Input Name" formControlName="name" />
+    <small *ngIf="form.get('name')?.errors || form.get('name')?.invalid">{{ form.get('name')?.errors['required']
+      }}</small>
+  </div>
+
+  <div style="display: flex; gap: 10px">
+    <button style="padding: 5px 10px;" (click)="reset()">Reset</button>
+    <button style="padding: 5px 10px;" (click)="submit()">Submit</button>
+  </div>
+</form>
+
+<ul>
+  <li *ngFor="let l of listName">
+    {{ l }}
+  </li>
+</ul>
